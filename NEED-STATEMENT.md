@@ -12,5 +12,41 @@ They have designed the autonomous flying bug bots called Robobees. Autonomously 
 ![fig 1](https://tse4.mm.bing.net/th?id=OIP.Z9vql26yqu4iyyzEgQk97gHaHa&pid=Api)
 
 
+To grasp the nature's design, consider the world of insects. Study the logic of the insect's construction by building.
+Build a hexapod (6 legged) exoskeleton powered by 2 remotely controlled motors. Add a head with pincers and antennae. Add an abdomen and perhaps a stinger. Give it noises or light or scents to communicate with. Create the flowers the insect has evolved with so that it can disperse pollen. Clad your construction brightly to attract attention or with careful camouflage to escape notice. Armor it so that it can battle.
 
+### Robobees
+
+
+![fig 2](https://wyss-prod.imgix.net/app/uploads/2016/08/08094417/Robobee-Penny.jpg?auto=format&q=90&fit=crop&w=400&h=225)
+
+
+The robobees are made in Harvard University by Wyss institute. it is based on the same biology as of fly. it has same body structure like a insect has. Its wings can flap 120 times per second. Which make the robobees to fly at the great height. It is powered by the ceramic strips that can expand up to use of electrical power source. It has control system which keeps the robobees balance and help to have correct coordination through it.
+The wings of the robobees are independent of each other wings. Like some insect which has same coordination like original insect the robobees can fly vertically, horizontally and hover.
+In the air. it can also moves like a regular insect. It has a wing which is 3 cm long and weight is light .the technology like this can be used for the many applications environmental monitoring, search and rescue operation and crop pollination. 
+
+
+### Robofly
+![fig 3](https://media.wired.com/photos/5afa199e95d5844ec4ac0526/master/pass/robofly.jpg)
+
+
+An article published in of times of India. The article name INSECT SIZE ROBOTS CAN SNIFF OUT THE GAS LEAKS
+These robots are small size make it go any small places .that many drones can’t go at that places. This bug bot was developed by the University of Washington. The weight of the bugbot is less. It’s powered by a laser beam. It uses the tiny PCB what converts the laser energy into electrical energy .So that can has enough energy to fly landoff. It can also use the solar panels by which it can get the sufficient energy to fly. [4] 
+
+## 1.4 Journals on bug bots
+
+From the small scale to the large insect all insect exhibits the locomotive motion in aerial and aquatic . To develop robots capable of hybrid aerial and aquatic locomotion. Furthermore, transitioning between aerial and aquatic environments posses substantial challenges at the scale of micro robots, where interfacial surface tension can be substantial relative to the weight and forces produced by the animal/robot. The robot is capable of flying and flapping in the water .the multimodal flapping strategy to efficiently locomotive in both fluids.The robot swims  water surface, lightweight electrolytic plates produce oxyhydrogen from the surrounding water that is collected by a buoyancy chamber. Increased buoyancy force from this electrochemical reaction gradually pushes the wings out of the water.
+These bug bots are capable flying swimming and make transition between air and water. The bug bots weights 175 milligram.
+The bots feature sets of wings capable of flapping in different configurations, allowing them to navigate through air and the much denser medium of water.
+For such tiny machines, the relative strength needed to not only move through water but to then break through the meniscus and suddenly recalibrate to lift into the air is considerable
+ The bot contains lightweight electrolytic plates. In order to rise up while submerged, these plates interact with the water to produce oxyhydrogen, which is stored in onboard buoyancy tanks.
+As the amount of oxyhydrogen increases so too does the buoyancy force. Eventually that force becomes great enough to push the robot’s wings out of the water into the air.
+
+
+### Air force bug bot (nano technology bugbot)
+![fig ](https://www.google.co.in/url?
+sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjn2enmg8_dAhXFq48KHcmvC80QjRx6BAgBEAU&url=https%3A%2F%2Fentonation.com%2Fu-s-military-program-darpa-research-insect-%allies%2F&psig=AOvVaw3RXDtbu3jAHlehngFbP81m&ust=1537719818251328)
+
+
+The system of bug bot is used at Warfield’s this can be launched or hand dropped depends on the situation .the small bug bots can hidden at anyplace foe weeks which can withstand air water and sunlight. The input sensor which helps the system to navigate. The wing helps the system to escape from the problem which interrupts on its sides and land. The can track the area and target. If they caught the enemy team. The bug bot can self explode they are also useful in the some operations. 
 
