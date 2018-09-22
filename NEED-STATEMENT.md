@@ -48,5 +48,5 @@ As the amount of oxyhydrogen increases so too does the buoyancy force. Eventuall
 sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjn2enmg8_dAhXFq48KHcmvC80QjRx6BAgBEAU&url=https%3A%2F%2Fentonation.com%2Fu-s-military-program-darpa-research-insect-%allies%2F&psig=AOvVaw3RXDtbu3jAHlehngFbP81m&ust=1537719818251328)
 
 
-The system of bug bot is used at Warfield’s this can be launched or hand dropped depends on the situation .the small bug bots can hidden at anyplace foe weeks which can withstand air water and sunlight. The input sensor which helps the system to navigate. The wing helps the system to escape from the problem which interrupts on its sides and land. The can track the area and target. If they caught the enemy team. The bug bot can self explode they are also useful in the some operations. 
+The system of bug bot is used at Warfield’s this can be launched or hand dropped depends on the situation .The small bug bots can hidden at anyplace foe weeks which can withstand air water and sunlight. The input sensor which helps the system to navigate. The wing helps the system to escape from the problem which interrupts on its sides and land. The can track the area and target. If they caught the enemy team. The bug bot can self explode they are also useful in the some operations. 
 
