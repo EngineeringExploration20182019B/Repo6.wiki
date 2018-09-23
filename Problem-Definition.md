@@ -69,13 +69,25 @@ Priority among various objectives is set through a technique called Pair-wise Co
 
 ## >Problem definition version<sub>(1.1)</sub>
 
-**“Design a bug bot for a insect museum which can show features of various insects , which has wireless connectivity ,affordable and rugged".**
+**"Design a bug bot for a insect museum which can show features of various insects , which has wireless connectivity ,affordable and rugged".**
 <br>
 
 ## >1.3 Identify constraints
 1. The bug bot should sense the obstacle of the range 3-8cms height.
 2. The length of the bug bot should be in the range of  6-9 inches.
 3. The cost of the bug bot should not exceed Rs 4000/-
+
+<br>
+
+## >Problem definition version<sub>(1.2)</sub>
+
+**"Design a bug bot for an insect museum which can show various features of  insects, which has wireless connectivity , affordable and rugged. The bug bot should sense the obstacles of the range 3-8cms height, should not exceed the lenght of 9inches and should not exceed the price of Rs 4000/-"**
+<br>
+
+## >Problem definition version<sub>(1.3)</sub>
+
+**"Design an attractive bug bot for an insect museum  which can show various features of  insects, which has wireless connectivity, affordable and rugged. The bug bot should be able to make a pleasant sound and should be able to display the various features of insects and should be able to sense the input instructions from a minimum distance  of 6-7feet.The bug bot should sense the obstacles of the range  3-8cms,should not exceed the lenght of 9inches and should not exceed the price of Rs 4000/-"**
+
 
 
 
