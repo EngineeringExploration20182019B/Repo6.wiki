@@ -39,4 +39,13 @@ by the features of various insects.
 |3.	Based on the cost of competing products available in the market.|Cost of the bug bot should be in the range of Rs 4000 to Rs 5000|
 |4.	The audience might like to view the functions of the bug bot without any external connections and it can even move freely around.|The bug bot should be operated through wireless connections.|
 |5.	The bug bot might be used roughly by the museum.|The bug bot body should be made of strong and light weight materials.|
+<br>
 
+## >1.1 Identify client’s objectives
+Step 1: Prepare a list of design objectives
+	Objectives
+01.	The bug bot should be user friendly.
+02.	The bug bot should be affordable .(less initial cost ,low maintenance )
+03.	The bug bot should be rugged enough.
+04.	The bug bot should have wireless connectivity.
+<br>
