@@ -42,10 +42,27 @@ by the features of various insects.
 <br>
 
 ## >1.1 Identify client’s objectives
+
 Step 1: Prepare a list of design objectives
+
 	Objectives
+
 01.	The bug bot should be user friendly.
 02.	The bug bot should be affordable .(less initial cost ,low maintenance )
 03.	The bug bot should be rugged enough.
 04.	The bug bot should have wireless connectivity.
 <br>
+
+## >1.2 Prioritize the identified design objectives
+
+Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)
+
+<br>
+
+|Objectives | Attractive | Wireless connectivity | Rugged | Affordable | Score |
+|-----------|------------|-----------------------|--------|------------|-------|
+|Aesthetic|***|1|0|1|2|
+|Wireless Connectivity|1|***|1|1|3|
+|Rugged|0|1|***|0|1|
+|Affordable|1|1|0|***|2|
+
