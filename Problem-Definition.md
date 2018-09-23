@@ -59,7 +59,7 @@ Priority among various objectives is set through a technique called Pair-wise Co
 
 <br>
 
-|Objectives | Attractive | Wireless connectivity | Rugged | Affordable | Score |
+|Objectives | Aesthetic  | Wireless connectivity | Rugged | Affordable | Score |
 |-----------|------------|-----------------------|--------|------------|-------|
 |Aesthetic|***|1|0|1|2|
 |Wireless Connectivity|1|***|1|1|3|
