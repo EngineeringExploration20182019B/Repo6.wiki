@@ -25,3 +25,18 @@
 |14. Which all features of insects can it perform?|Establish functions |
 |15. To what distance it can sense the input to give required output?| |
 |16. What all objects it can sense?| |
+
+<br>
+
+## >Obtain the information through basic survey and customer interaction and arrive at requirements
+<br>
+
+|Observation and from Lit. Survey                                    | Requirements                                      |
+|--------------------------------------------------------------------|---------------------------------------------------|
+|1. The museum should be able to satisfy the audience |The bug bot should be able to perform multiple functions.|
+by the features of various insects.
+|2.	The museum might use the bug bots continuously through tout the day.|The bug bot must be rugged enough|
+|3.	Based on the cost of competing products available in the market.|Cost of the bug bot should be in the range of Rs 4000 to Rs 5000|
+|4.	The audience might like to view the functions of the bug bot without any external connections and it can even move freely around.|The bug bot should be operated through wireless connections.|
+|5.	The bug bot might be used roughly by the museum.|The bug bot body should be made of strong and light weight materials.|
+
