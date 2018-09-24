@@ -18,3 +18,10 @@
 |2. Instruction|2. Sensing |
 | |3. Making sound|
 | |4. Fluttering Wings|
+
+![_20180924_133111](https://user-images.githubusercontent.com/42490102/45942109-c5724980-bffe-11e8-8020-495a2b82591c.jpg)
+
+## Task 2.5: Write the glass box representation of the above system
+
+
+
