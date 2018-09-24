@@ -50,3 +50,18 @@ sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjn2enmg8_dAhXFq
 
 The system of bug bot is used at Warfield’s this can be launched or hand dropped depends on the situation .The small bug bots can hidden at anyplace foe weeks which can withstand air water and sunlight. The input sensor which helps the system to navigate. The wing helps the system to escape from the problem which interrupts on its sides and land. The can track the area and target. If they caught the enemy team. The bug bot can self explode they are also useful in the some operations. 
 
+## DIY Projects
+
+1) https://www.youtube.com/watch?v=s36iBtNnHkw
+2) https://www.instructables.com/id/Make-a-very-simple-insect-robot-toy/
+3) https://www.youtube.com/watch?v=jzJrXy5HVHw
+4) https://www.youtube.com/watch?v=4xuIErOk2h0
+5) https://www.youtube.com/watch?v=zKcdM-RftuY
+6) https://www.youtube.com/watch?v=eNG1nza1ktc
+7) https://www.youtube.com/watch?v=Sdna5gaTZHA
+
+## 1.6) Working principle
+The diagram given below shows us some important parts like switch, battery ,dc vibration motor. when they are connected and switch is turned on the current flows in the circuit by this the dc motor gets into action and dc motor starts vibrating.
+
+
+
