@@ -43,8 +43,8 @@ In the air. it can also moves like a regular insect. It has a wing which is 3 cm
 ![fig 3](https://media.wired.com/photos/5afa199e95d5844ec4ac0526/master/pass/robofly.jpg)
 
 
-An article published in of times of India.  <The article name INSECT SIZE ROBOTS CAN SNIFF OUT THE GAS LEAKS>
-These robots are small size make it go any small places .that many drones can’t go at that places. This bug bot was developed by the University of Washington. The weight of the bugbot is less. It’s powered by a laser beam. It uses the tiny PCB what converts the laser energy into electrical energy .So that can has enough energy to fly landoff. It can also use the solar panels by which it can get the sufficient energy to fly. [3] 
+An article published in of times of India.The article name INSECT SIZE ROBOTS CAN SNIFF OUT THE GAS LEAKS
+These robots are small size make it go any small places .that many drones can’t go at that places. This bug bot was developed by the University of Washington. The weight of the bug bot is less. It’s powered by a laser beam. It uses the tiny PCB what converts the laser energy into electrical energy .So that can has enough energy to fly land off. It can also use the solar panels by which it can get the sufficient energy to fly. [3] 
 
 ## 1.4 Journals on bug bots
 
