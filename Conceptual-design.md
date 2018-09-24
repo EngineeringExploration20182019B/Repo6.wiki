@@ -8,6 +8,8 @@
 
 ## Task 2.3: Functional Structure (Write detailed system sub functions for each Use case)
 
+![_20180924_131453](https://user-images.githubusercontent.com/42490102/45941709-0701f500-bffd-11e8-8e3c-6b0287ebf131.jpg)
+
 
 
  
