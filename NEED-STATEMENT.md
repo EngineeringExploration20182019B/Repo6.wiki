@@ -1,3 +1,5 @@
+
+***
 # PROBLEM DEFINITION
 
 ## 1.1  NEED STATEMENT
@@ -21,7 +23,7 @@ Build a hexapod (6 legged) exoskeleton powered by 2 remotely controlled motors. 
 
 
 ## First insect-size robot that can fly,swim
-![fig 2](http://ste.india.com/sites/default/files/2015/10/26/426351-robot.jpg)
+![fig 2](http://ste.india.com/sites/default/files/2015/10/26/426351-robot.jpg)> 
 
 For the first time, scientists have designed an insect-like robot smaller than a paperclip that can both fly and swim - paving the way for future dual aerial aquatic robotic vehicles.The biggest challenge is conflicting design requirements: aerial vehicles require large airfoils like wings or sails to generate lift while underwater vehicles need to minimize surface area to reduce drag.To solve this engineer at the Harvard University's John A Paulson School of Engineering and Applied took a clue from puffins.
 
@@ -41,7 +43,7 @@ In the air. it can also moves like a regular insect. It has a wing which is 3 cm
 ![fig 3](https://media.wired.com/photos/5afa199e95d5844ec4ac0526/master/pass/robofly.jpg)
 
 
-An article published in of times of India. The article name INSECT SIZE ROBOTS CAN SNIFF OUT THE GAS LEAKS
+An article published in of times of India.  <The article name INSECT SIZE ROBOTS CAN SNIFF OUT THE GAS LEAKS>
 These robots are small size make it go any small places .that many drones can’t go at that places. This bug bot was developed by the University of Washington. The weight of the bugbot is less. It’s powered by a laser beam. It uses the tiny PCB what converts the laser energy into electrical energy .So that can has enough energy to fly landoff. It can also use the solar panels by which it can get the sufficient energy to fly. [3] 
 
 ## 1.4 Journals on bug bots
@@ -109,7 +111,7 @@ Looking at the market, quality, efficiency, built quality and user friendliness 
 [5]https://eurekalert.org/pub_releases/2017-12/cu-ept121417.php
 
 
-[6]https://www.hexbug.com/  
+[6]https://www.hexbug.com/ 
 
 
-
+ 
