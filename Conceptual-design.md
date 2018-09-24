@@ -8,8 +8,13 @@
 
 ## Task 2.3: Functional Structure (Write detailed system sub functions for each Use case)
 
-![_20180924_131453](https://user-images.githubusercontent.com/42490102/45941709-0701f500-bffd-11e8-8e3c-6b0287ebf131.jpg)
+![_20180924_131453](https://user-images.githubusercontent.com/42490102/45941776-50eadb00-bffd-11e8-935c-adbcd1a0a2fb.jpg)
 
+## Task 2.4: List the inputs, outputs of the system and represent black box model 
 
-
- 
+|Inputs|Outputs|
+|------|-------|
+|1. Electricity|1. Moving|
+|2. Instruction|2. Sensing |
+| |3. Making sound|
+| |4. Fluttering Wings|
