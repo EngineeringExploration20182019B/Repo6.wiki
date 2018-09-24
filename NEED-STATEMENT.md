@@ -66,13 +66,33 @@ The system of bug bot is used at Warfield’s this can be launched or hand dropp
 ## DIY Projects
 
 1) https://www.youtube.com/watch?v=s36iBtNnHkw
-2) https://www.instructables.com/id/Make-a-very-simple-insect-robot-toy/
-3) https://www.youtube.com/watch?v=jzJrXy5HVHw
-4) https://www.youtube.com/watch?v=4xuIErOk2h0
-5) https://www.youtube.com/watch?v=zKcdM-RftuY
-6) https://www.youtube.com/watch?v=eNG1nza1ktc
-7) https://www.youtube.com/watch?v=Sdna5gaTZHA
 
+the first component used in bug bot is dc motor which is connected to the wire by the soldering process and switch and battery is connected. when switch is turned on the dc motor starts working.the dc motor is fixed on the the top surface of the battery and we use copper wire to make the legs of the bug bot.  
+
+
+2) https://www.instructables.com/id/Make-a-very-simple-insect-robot-toy/
+
+
+The necessary components used are vibration motor,battery,battery holder,switch,general purpose pcb,resistor and soldering.
+we should connect the pcb with the vibration motor with soldering.then connected to the battery. then connect the resistors to make legs. when we turn on the switch the bot moves smoothly in surface.
+
+
+3) https://www.youtube.com/watch?v=4xuIErOk2h0
+
+The RoboBee is a miniature robot that has long been able to fly.if it lands in water Using a modified flapping technique  can also swim. This is the first-ever aerial and aquatic capable insect-scale robot. 
+
+
+4) https://www.youtube.com/watch?v=zKcdM-RftuY
+
+it can fly like a real dragonfly
+materials used are
+1,coreless motor 3.7 v dc,
+2.9v battery,
+3.some metal and electrical wires,
+4.switch,
+5.plastic bottle and plastic bag
+
+6) https://www.youtube.com/watch?v=Sdna5gaTZHA
 ## 1.6) Working principle
 The diagram given below shows us some important parts like switch, battery ,dc vibration motor. when they are connected and switch is turned on the current flows in the circuit by this the dc motor gets into action and dc motor starts vibrating.
 ![fig 4](https://cdn.instructables.com/FW1/T6O2/ICEMSRS5/FW1T6O2ICEMSRS5.LARGE.jpg)
