@@ -23,5 +23,7 @@
 
 ## Task 2.5: Write the glass box representation of the above system
 
+![_20180924_133901](https://user-images.githubusercontent.com/42490102/45942397-d96a7b00-bfff-11e8-99cc-07f29b0b350d.jpg)
+
 
 
