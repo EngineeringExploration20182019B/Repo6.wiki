@@ -33,7 +33,11 @@
 
 ![img_20180924_134901](https://user-images.githubusercontent.com/42490102/46022727-c390af00-c100-11e8-9894-93b8340b8807.jpg)
 
-**Concept 2 : Here the movement of the bug bot is by Klann linkage mechanism,contolling is through IR Transmitter and receiver and producing sound is by vibrating disk motor.**
+**Concept 2 : Here the movement of the bug bot is by Klann linkage mechanism,contolling is through RC control and producing sound is by vibrating disk motor.**
+
+![img_20180924_135018](https://user-images.githubusercontent.com/42490102/46022895-1e2a0b00-c101-11e8-8f9d-163f7b7da57a.jpg)
+
+**Concept 3: Here the  movement of the bug bot is by 4 bar linkage mechanism, controlling is by IR Transmitter and receiver and producing sound by vibrating bell.**
 
 
 
