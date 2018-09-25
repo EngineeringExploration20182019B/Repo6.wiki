@@ -39,6 +39,10 @@
 
 **Concept 3: Here the  movement of the bug bot is by 4 bar linkage mechanism, controlling is by IR Transmitter and receiver and producing sound by vibrating bell.**
 
+![img_20180924_135157](https://user-images.githubusercontent.com/42490102/46022853-03f02d00-c101-11e8-9678-e45cf6615fd1.jpg)
+
+**Concept 4: Here the movement of the bug bot is by sarrus linkage mechanism , controlling is by Wifi and producing sound through speaker/microphone.**
+
 
 
 
