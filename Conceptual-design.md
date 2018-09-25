@@ -25,5 +25,8 @@
 
 ![_20180924_133901](https://user-images.githubusercontent.com/42490102/45942397-d96a7b00-bfff-11e8-99cc-07f29b0b350d.jpg)
 
+## Task 2.6: Complete the morphological chart by exploring the other alternative means of achieving the sub functions. (You are allowed to use internet to explore means)
+
+Task 2.7: In the above table draw the selection path showing the concepts Draw the four conceptual models below.
 
 
