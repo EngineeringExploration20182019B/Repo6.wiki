@@ -43,6 +43,9 @@
 
 **Concept 4: Here the movement of the bug bot is by sarrus linkage mechanism , controlling is by Wifi and producing sound through speaker/microphone.**
 
+![img_20180924_135225](https://user-images.githubusercontent.com/42490102/46022929-2bdf9080-c101-11e8-9be7-296b820d953f.jpg)
+
+
 
 
 
