@@ -27,6 +27,14 @@
 
 ## Task 2.6: Complete the morphological chart by exploring the other alternative means of achieving the sub functions. (You are allowed to use internet to explore means)
 
-Task 2.7: In the above table draw the selection path showing the concepts Draw the four conceptual models below.
+## Task 2.7: In the above table draw the selection path showing the concepts Draw the four conceptual models below.
+
+**Concept 1 : Here the movement of the bug bot is by Legs ,controlling is through Bluetooth and vibrating DC motor is used to produce sound.**
+
+![img_20180924_134901](https://user-images.githubusercontent.com/42490102/46022727-c390af00-c100-11e8-9894-93b8340b8807.jpg)
+
+**Concept 2 : Here the movement of the bug bot is by Klann linkage mechanism,contolling is through IR Transmitter and receiver and producing sound is by vibrating disk motor.**
+
+
 
 
