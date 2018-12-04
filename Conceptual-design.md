@@ -73,6 +73,8 @@
 
 ## Selected Concept
 
+![img_20180924_135225](https://user-images.githubusercontent.com/42490102/46022929-2bdf9080-c101-11e8-9be7-296b820d953f.jpg)
+
 
 
 
