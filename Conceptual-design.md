@@ -52,6 +52,30 @@
 3. Affordable
 4. Wireless connectivity
 
+### Assingning the weightage for the stated objectives.
+|Objective | Weightage |
+|----------|-----------|
+|Attractive | 09|
+|Rugged | 07 |
+|Affordable| 06 |
+|Wireless connectivity| 05 |
+
+### PUGH CHART
+|Objective|Concept 01 | Concept 02| Concept 03 | Concept 04|
+|---------|----------|----------|-----------|----------|
+|Attractive | + | + | Datum | ++|
+|Rugged | +| 0|Datum | 0|
+|Affordable | + | + | Datum | 0|
+|Wireless Connectivity| - | 0 | Datum | + |
+|+Score | 23 | 15 | 0 | 23|
+|-Score | -5 | 0 | 0 | 0|
+|TOTAL | 19 | 15 | 0 | 23 |
+
+## Selected Concept
+
+
+
+
 
 
 
