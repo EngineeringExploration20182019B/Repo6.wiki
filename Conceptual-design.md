@@ -1,6 +1,6 @@
 ## Task 2.1 : For the chosen need statement ,write the problem defination
 
-**"Design an attractive bug bot for an insect museum which can show various features like sense obstacles , flutter its wings , make pleasant sound , has wireless connectivity and crowl . The bug bot should be affordable price and should be rugged enough. The bug bot should sense the obstacles of range 3-8 cm height , should not exceed the length of 9 inches and should not exceed price of 4000/-**
+**"Design an attractive bug bot for an insect museum which can show various features like sense obstacles , flutter its wings , has wireless connectivity and crowl . The bug bot should be affordable price and should be rugged enough. The bug bot should sense the obstacles of range 3-8 cm height , should not exceed the length of 9 inches and should not exceed price of 35000/-**
 
 ## Task 2.2 : Write Use case diagram to represent the above system.
 
@@ -29,21 +29,29 @@
 
 ## Task 2.7: In the above table draw the selection path showing the concepts Draw the four conceptual models below.
 
-**Concept 1 : Here the movement of the bug bot is by Legs ,controlling is through Bluetooth and vibrating DC motor is used to produce sound.**
+**Concept 1 : Here the movement of the bug bot is by Legs ,controlling is through wifi and vibrating DC motor is used to produce sound.**
 
 ![img_20180924_134901](https://user-images.githubusercontent.com/42490102/46022727-c390af00-c100-11e8-9894-93b8340b8807.jpg)
 
-**Concept 2 : Here the movement of the bug bot is by Klann linkage mechanism,contolling is through RC control and producing sound is by vibrating disk motor.**
+**Concept 2 : Here the movement of the bug bot is by sarrus linkage mechanism,contolling is through RC control and producing sound is by vibrating disk motor.**
 
 ![img_20180924_135018](https://user-images.githubusercontent.com/42490102/46022895-1e2a0b00-c101-11e8-8f9d-163f7b7da57a.jpg)
 
-**Concept 3: Here the  movement of the bug bot is by 4 bar linkage mechanism, controlling is by IR Transmitter and receiver and producing sound by vibrating bell.**
+**Concept 3: Here the  movement of the bug bot is by 4 bar linkage mechanism, controlling is by IR Transmitter and receiver and producing sound through speaker/microphone.**
 
 ![img_20180924_135157](https://user-images.githubusercontent.com/42490102/46022853-03f02d00-c101-11e8-9678-e45cf6615fd1.jpg)
 
-**Concept 4: Here the movement of the bug bot is by sarrus linkage mechanism , controlling is by Wifi and producing sound through speaker/microphone.**
+**Concept 4: Here the movement of the bug bot is by klann linkage mechanism , controlling is by bluetooth and producing sound by vibrating bell .**
 
 ![img_20180924_135225](https://user-images.githubusercontent.com/42490102/46022929-2bdf9080-c101-11e8-9be7-296b820d953f.jpg)
+
+
+### Below are the identified and prioritised objectives
+1. Attractive 
+2. Rugged
+3. Affordable
+4. Wireless connectivity
+
 
 
 
