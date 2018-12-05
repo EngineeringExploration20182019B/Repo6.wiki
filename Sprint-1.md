@@ -1,3 +1,4 @@
+
 ## Sprint Planning 
 
 ### 3D model and drawings of the subsystem 1
@@ -11,3 +12,9 @@
 ### Circuit diagram 
 
 ![circuit of sprint 1](https://user-images.githubusercontent.com/42490102/49498057-e58c7780-f88f-11e8-964d-0f3ff90e6bb1.png)
+
+### Sprint Building
+In sprint 1 we will make the bug bot move forward and backward with an arduino program.
+
+### Sprint testing 
+Arduino program for movement was uploaded as a results the bug bot was able to move forward and backward .
