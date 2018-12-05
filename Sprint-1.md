@@ -21,3 +21,6 @@ Arduino program for movement was uploaded as a results the bug bot was able to m
 ![e5ae717d-ae52-42a9-a35f-e336b191a03c](https://user-images.githubusercontent.com/42490102/49499312-a6f8bc00-f893-11e8-9b7a-c4b1c9d948d4.jpg)
 
 ### Flow Chart
+
+
+![466d1e10-1a73-475f-ac92-2c2d4d591648](https://user-images.githubusercontent.com/42490102/49499311-a5c78f00-f893-11e8-9020-9a330ccd07c1.jpg)
