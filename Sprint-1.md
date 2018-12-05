@@ -3,5 +3,7 @@
 ### 3D model and drawings of the subsystem 1
 
 ![screenshot 38](https://user-images.githubusercontent.com/42490102/49497717-1cae5900-f88f-11e8-9028-edd1ac97125f.png)
+![screenshot 39](https://user-images.githubusercontent.com/42490102/49497773-3ea7db80-f88f-11e8-9bb5-7651a6614eca.png)
 
-
+### Assembled
+![screenshot 41](https://user-images.githubusercontent.com/42490102/49497870-6f881080-f88f-11e8-9512-ea5c223c6695.png)
