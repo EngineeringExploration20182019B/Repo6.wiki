@@ -18,3 +18,6 @@ In sprint 1 we will make the bug bot move forward and backward with an arduino p
 
 ### Sprint testing 
 Arduino program for movement was uploaded as a results the bug bot was able to move forward and backward .
+![e5ae717d-ae52-42a9-a35f-e336b191a03c](https://user-images.githubusercontent.com/42490102/49499312-a6f8bc00-f893-11e8-9b7a-c4b1c9d948d4.jpg)
+
+### Flow Chart
