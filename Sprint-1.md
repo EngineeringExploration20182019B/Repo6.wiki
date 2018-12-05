@@ -7,3 +7,7 @@
 
 ### Assembled
 ![screenshot 41](https://user-images.githubusercontent.com/42490102/49497870-6f881080-f88f-11e8-9512-ea5c223c6695.png)
+
+### Circuit diagram 
+
+![circuit of sprint 1](https://user-images.githubusercontent.com/42490102/49498057-e58c7780-f88f-11e8-964d-0f3ff90e6bb1.png)
