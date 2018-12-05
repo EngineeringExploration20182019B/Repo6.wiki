@@ -27,6 +27,13 @@
 
 ## Task 2.6: Complete the morphological chart by exploring the other alternative means of achieving the sub functions. (You are allowed to use internet to explore means)
 
+|**Function**|**Mean 1**|**Mean 2**|**Mean 3**|**Mean 4**|
+|------------|----------|----------|----------|----------|
+|Sensing|IR photoelectric sensor|Ultrasonic Sensor|Silicon techno IR sensor|IR sensor|
+|Movement|Legs|Sarrus Linkage mechanism | 4-bar linkage mechanism | Klann mechanism|
+|Wireless control|Wifi|RC control| IR transmitter and receiver| Bluetooth|
+|Making sound|DC vibrator motor|Vibrating disk motor| Speaker/microphone|Vibrating bell|
+
 ## Task 2.7: In the above table draw the selection path showing the concepts Draw the four conceptual models below.
 
 **Concept 1 : Here the movement of the bug bot is by Legs ,controlling is through wifi and vibrating DC motor is used to produce sound.**
@@ -52,7 +59,7 @@
 3. Affordable
 4. Wireless connectivity
 
-### Assingning the weightage for the stated objectives.
+### Assigning the weightage for the stated objectives.
 |Objective | Weightage |
 |----------|-----------|
 |Attractive | 09|
