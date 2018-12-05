@@ -2,7 +2,7 @@ The need statement we received was to design a bug bot for an insect museum .The
 
 1 . Sarrus Linkage Mechanism 
 2. 4-bar Linkage mechhanism 
-3. Through legs 
+3. Through wheels
 4. Klann Mechanism 
 
 The sensing function can be achieved  by 
